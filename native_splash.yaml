@@ -1,0 +1,10 @@
+flutter_native_splash:
+  android: true
+  ios: true
+  color: "#FFFFFF"
+  image: assets/whitlogo.png
+
+  # Add this section for modern Android versions
+  android_12:
+    image: assets/whitlogo.png
+    color: "#FFFFFF"
